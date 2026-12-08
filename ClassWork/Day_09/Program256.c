@@ -1,0 +1,36 @@
+#include<stdio.h>                 
+#include<stdlib.h>
+#include<string.h>
+
+int countSmallX(char *str)
+{
+    int icount = 0;
+
+    while(*str != '\0')
+    {
+        if(*str >= 'a' && *str<= 'z' )                
+        {
+          icount++;
+        }
+        str++;                           
+    }
+
+    return icount;           
+}
+
+ 
+int main()
+{  
+    char Arr[100] = {'\0'};                      
+    int iRet = 0;
+
+
+    printf("Enter string : \n");
+    scanf("%[^'\n']s",Arr);
+
+    iRet = countSmallX(Arr);
+
+    printf("frequency of Small letters  : %d\n",iRet);
+
+    return EXIT_SUCCESS;
+}
